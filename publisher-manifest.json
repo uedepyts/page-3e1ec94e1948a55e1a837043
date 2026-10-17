@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "cac7217338b38b5299e96c47",
+  "owner": "uedepyts",
+  "repo": "page-3e1ec94e1948a55e1a837043",
+  "title": "云深不知处(ysbzc)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3e1ec94e1948a55e1a837043",
+      "a": "云深不知处(ysbzc)",
+      "b": "",
+      "entity": "云深不知处(ysbzc)",
+      "brand": "云深不知处(ysbzc)",
+      "separator": "",
+      "path": "index.html",
+      "hash": "f1b1d44df4df47706b9f48de7f0e8424fc7d217300483b5c2ceaea13307938d4",
+      "content": {
+        "keyword1": "云深不知处(ysbzc)",
+        "keyword2": "",
+        "primary_entity": "云深不知处(ysbzc)",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "云深不知处(ysbzc)提供分层流量套餐与多设备支持，按需选择基础版、旗舰版或团队版，连接稳定、配置简洁。",
+          "AI_DESCRIPTION": "云深不知处(ysbzc)提供分层流量套餐与多设备支持，按需选择基础版、旗舰版或团队版，连接稳定、配置简洁。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n  :root {--wine: #6b1f2e;--wine-dark: #4a1520;--wine-light: #8a2a3d;--ivory: #f5ecd9;--ivory-dim: #e8dcc0;--paper: #faf6ec;--ink: #2a1a1a}\n  * {box-sizing: border-box;margin: 0;padding: 0}\n  html {}\n  body {background: var(--paper);color: var(--ink);font-family: \"PingFang SC\", \"Microsoft YaHei\", \"Hiragino Sans GB\", sans-serif;line-height: 1.7;font-size: 16px}\n  a {color: var(--wine);text-decoration: none}\n  a:hover {text-decoration: underline;text-underline-offset: 3px}\n  .container {max-width: 1100px;margin: 0 auto;padding: 0 24px}\n\n  /* Hero 海报式 */\n  .hero {min-height: 100vh;display: flex;flex-direction: column;justify-content: center;align-items: center;background: var(--wine);color: var(--ivory);text-align: center;position: relative;padding: 40px 24px}\n  .hero::before {content: \"\";position: absolute;top: 0;left: 0;right: 0;bottom: 0;background: repeating-linear-gradient(\n      0deg,\n      transparent 0,\n      transparent 2px,\n      rgba(245,236,217,0.03) 2px,\n      rgba(245,236,217,0.03) 4px\n    );pointer-events: none}\n  .hero h1 {font-size: clamp(48px, 12vw, 140px);font-weight: 900;line-height: 0.95;letter-spacing: -0.02em;margin-bottom: 12px;word-break: break-word}\n  .hero .tagline {font-size: clamp(14px, 2.5vw, 20px);letter-spacing: 0.3em;text-transform: uppercase;opacity: 0.7;margin-bottom: 40px}\n  .hero .anchors {display: flex;flex-wrap: wrap;gap: 12px;justify-content: center}\n  .hero .anchors a {color: var(--ivory);border: 1px solid rgba(245,236,217,0.4);padding: 8px 20px;font-size: 14px;border-radius: 0;transition: all 0.2s}\n  .hero .anchors a:hover {background: var(--ivory);color: var(--wine);text-decoration: none}\n\n  /* Section 通用 */\n  section {padding: 80px 0}\n  section > .container > h2 {font-size: clamp(28px, 5vw, 42px);color: var(--wine);margin-bottom: 8px;font-weight: 800}\n  section > .container > .section-sub {color: #6a5a5a;margin-bottom: 40px;font-size: 15px}\n\n  /* 票据风格卡片 */\n  .ticket {border: 2px dashed var(--wine);background: var(--ivory);padding: 24px;position: relative;margin-bottom: 20px}\n  .ticket::before, .ticket::after {content: \"\";position: absolute;width: 20px;height: 20px;background: var(--paper);border: 2px dashed var(--wine);border-radius: 50%}\n  .ticket::before {top: -14px;left: -14px;clip-path: inset(50% 50% 0 0)}\n  .ticket::after {bottom: -14px;right: -14px;clip-path: inset(0 0 50% 50%)}\n  .ticket h3 {color: var(--wine);margin-bottom: 12px;font-size: 20px}\n  .ticket .ticket-no {position: absolute;top: 12px;right: 20px;font-size: 12px;color: var(--wine-light);letter-spacing: 0.1em}\n  .ticket ul {list-style: none}\n  .ticket ul li {padding: 6px 0;border-bottom: 1px dotted var(--ivory-dim);font-size: 15px;display: flex;align-items: flex-start;gap: 8px}\n  .ticket ul li::before {content: \"·\";color: var(--wine);font-weight: bold;font-size: 20px;line-height: 1}\n  .ticket ul li:last-child {border-bottom: none}\n\n  /* 套餐阶梯式 */\n  .plans-stair {display: flex;flex-direction: column;gap: 0;max-width: 720px;margin: 0 auto}\n  .plan-step {border: 2px dashed var(--wine);background: var(--ivory);padding: 28px 32px;position: relative}\n  .plan-step:nth-child(1) {margin-left: 0;margin-right: auto;width: 85%}\n  .plan-step:nth-child(2) {margin-left: 7.5%;margin-right: 0;width: 92.5%;background: var(--wine);color: var(--ivory);border-color: var(--wine-dark)}\n  .plan-step:nth-child(2) h3,\n  .plan-step:nth-child(2) .price,\n  .plan-step:nth-child(2) .annual {color: var(--ivory)}\n  .plan-step:nth-child(2) ul li {border-bottom-color: rgba(245,236,217,0.2)}\n  .plan-step:nth-child(2) ul li::before {color: var(--ivory)}\n  .plan-step:nth-child(3) {margin-left: 15%;margin-right: 0;width: 85%}\n  .plan-step .featured-tag {position: absolute;top: -14px;right: 24px;background: var(--ivory);color: var(--wine);padding: 4px 12px;font-size: 12px;border: 1px solid var(--wine);letter-spacing: 0.1em}\n  .plan-step h3 {font-size: 24px;margin-bottom: 8px}\n  .plan-step .price {font-size: 32px;font-weight: 800;margin-bottom: 4px}\n  .plan-step .annual {font-size: 13px;color: #6a5a5a;margin-bottom: 16px}\n  .plan-step ul {list-style: none}\n  .plan-step ul li {padding: 8px 0;border-bottom: 1px dotted var(--ivory-dim);font-size: 15px;display: flex;gap: 8px}\n  .plan-step ul li::before {content: \"✓\";color: var(--wine);font-weight: bold}\n  .plan-step:nth-child(2) ul li::before {color: var(--ivory)}\n\n  /* FAQ 分组 */\n  .faq-group {margin-bottom: 40px}\n  .faq-group > h3 {color: var(--wine);font-size: 18px;padding-bottom: 8px;border-bottom: 2px solid var(--wine);margin-bottom: 20px}\n  .faq-item {border-left: 3px solid var(--ivory-dim);padding: 12px 0 12px 20px;margin-bottom: 16px}\n  .faq-item .q {font-weight: 600;color: var(--ink);margin-bottom: 6px;font-size: 15px}\n  .faq-item .q::before {content: \"Q \";color: var(--wine);font-weight: 800}\n  .faq-item .a {color: #5a4a4a;font-size: 14px;line-height: 1.6}\n  .faq-item .a::before {content: \"A \";color: var(--wine-light);font-weight: 700}\n\n  /* 客户端说明 */\n  .client-note {border: 2px dashed var(--wine);background: var(--ivory);padding: 24px 28px}\n  .client-note p {margin-bottom: 12px}\n  .client-note p:last-child {margin-bottom: 0}\n\n  /* 使用说明 */\n  .steps {counter-reset: step;list-style: none}\n  .steps > li {counter-increment: step;padding: 20px 0 20px 56px;border-bottom: 1px dashed var(--ivory-dim);position: relative}\n  .steps > li::before {content: counter(step, decimal-leading-zero);position: absolute;left: 0;top: 18px;font-size: 24px;font-weight: 800;color: var(--wine);opacity: 0.4}\n  .steps > li:last-child {border-bottom: none}\n  .steps > li strong {color: var(--wine)}\n\n  /* 页脚 */\n  footer {background: var(--wine-dark);color: var(--ivory-dim);padding: 40px 0;text-align: center;font-size: 13px}\n  footer .footer-links {display: flex;gap: 20px;justify-content: center;margin-bottom: 16px;flex-wrap: wrap}\n  footer .footer-links a {color: var(--ivory)}\n\n  @media (max-width: 640px) {\n    .plan-step:nth-child(1),\n    .plan-step:nth-child(2),\n    .plan-step:nth-child(3) {width: 100%;margin-left: 0}\n    section {padding: 56px 0}\n  }\n</style><main>\n\n<section class=\"hero\" id=\"top\">\n  <div class=\"tagline\">ysbzc</div>\n  <h1>云深不知处(ysbzc) · 云深不知处</h1>\n  <p>\n    分层流量、多设备支持、按需选择。<br>不吹性能，只列清楚你能拿到什么。\n  </p>\n  <nav class=\"anchors\">\n    <a href=\"#plans\">查看套餐</a>\n    <a href=\"#guide\">使用说明</a>\n    <a href=\"#client\">客户端</a>\n    <a href=\"#faq\">常见问题</a>\n  </nav>\n</section>\n\n<section id=\"about\">\n  <div class=\"container\">\n    <h2>关于云深不知处</h2>\n    <p class=\"section-sub\">不绕弯子，直接说清楚我们提供什么。</p>\n    <div class=\"ticket\">\n      <span class=\"ticket-no\">NO.001 / 服务说明</span>\n      <h3>服务清单</h3>\n      <ul>\n        <li>提供按月计费的流量套餐，覆盖个人到团队使用场景</li>\n        <li>支持多设备同时在线，具体数量随套餐层级递增</li>\n        <li>套餐包含流媒体解锁能力，旗舰版及以上支持游戏加速优化</li>\n        <li>按年付费享折扣，价格透明，无隐藏费用</li>\n        <li>工单支持覆盖全部套餐，旗舰版及以上享优先处理</li>\n      </ul>\n    </div>\n  </div>\n</section>\n\n<section id=\"plans\">\n  <div class=\"container\">\n    <h2>套餐与价格</h2>\n    <p class=\"section-sub\">三档可选，按需选取，年付有折扣。</p>\n\n    <div class=\"plans-stair\">\n      <div class=\"plan-step\">\n        <h3>基础版</h3>\n        <div class=\"price\">¥15/月</div>\n        <div class=\"annual\">按年付仅需 ¥150/年</div>\n        <ul>\n          <li>每月 100GB 极速流量</li>\n          <li>支持 3 台设备同时在线</li>\n          <li>解锁基础流媒体</li>\n          <li>普通线路节点池</li>\n        </ul>\n      </div>\n\n      <div class=\"plan-step\">\n        <span class=\"featured-tag\">推荐</span>\n        <h3>旗舰版</h3>\n        <div class=\"price\">¥35/月</div>\n        <div class=\"annual\">按年付仅需 ¥350/年</div>\n        <ul>\n          <li>每月 300GB 极速流量</li>\n          <li>支持 5 台设备同时在线</li>\n          <li>全节点原生流媒体解锁</li>\n          <li>IPLC 专线游戏加速优化</li>\n          <li>7×24 优先工单支持</li>\n        </ul>\n      </div>\n\n      <div class=\"plan-step\">\n        <h3>团队版</h3>\n        <div class=\"price\">¥85/月</div>\n        <div class=\"annual\">按年付仅需 ¥850/年</div>\n        <ul>\n          <li>每月 1000GB 极速流量</li>\n          <li>支持 20 台设备同时在线</li>\n          <li>VIP 专属高带宽节点</li>\n          <li>支持企业定制路由</li>\n          <li>专属客户经理服务</li>\n        </ul>\n      </div>\n    </div>\n  </div>\n</section>\n\n<section id=\"guide\">\n  <div class=\"container\">\n    <h2>使用说明</h2>\n    <p class=\"section-sub\">从购买到连接，四步完成。</p>\n    <ol class=\"steps\">\n      <li><strong>选择套餐</strong> — 根据设备数量和流量需求，在基础版、旗舰版、团队版中选择一档。不确定的话，先从基础版试起。</li>\n      <li><strong>完成付款</strong> — 支持月付和年付，年付价格已在套餐页标明。付款后账号即时开通。</li>\n      <li><strong>下载客户端</strong> — 根据你的设备系统获取对应客户端，安装后输入账号信息登录。具体说明见下方客户端区块。</li>\n      <li><strong>选择节点连接</strong> — 在客户端内选择节点，点击连接即可。旗舰版及以上套餐的游戏加速路由会在连接后自动生效。</li>\n    </ol>\n  </div>\n</section>\n\n<section id=\"client\">\n  <div class=\"container\">\n    <h2>客户端</h2>\n    <p class=\"section-sub\">关于客户端获取与安装的说明。</p>\n    <div class=\"client-note\">\n      <p>云深不知处支持主流桌面与移动平台。开通套餐后，登录账户后台即可查看对应系统的客户端配置信息与导入教程。</p>\n      <p>各平台客户端的具体版本与下载入口以账户后台展示为准。如需协助导入配置，可通过工单提交请求。</p>\n      <p>团队版用户如需批量部署，可联系专属客户经理获取配置包与部署指引。</p>\n    </div>\n  </div>\n</section>\n\n<section id=\"faq\">\n  <div class=\"container\">\n    <h2>常见问题</h2>\n    <p class=\"section-sub\">按主题分组，找你想问的。</p>\n\n    <div class=\"faq-group\">\n      <h3>套餐与计费</h3>\n      <div class=\"faq-item\">\n        <p class=\"q\">月付和年付可以切换吗？</p>\n        <p class=\"a\">可以。到期前在账户后台切换计费周期，费用按差价补算。年付转月付不退差额，建议到期后再切。</p>\n      </div>\n      <div class=\"faq-item\">\n        <p class=\"q\">流量每月重置还是累计？</p>\n        <p class=\"a\">每月重置。基础版 100GB、旗舰版 300GB、团队版 1000GB 均为每月独立配额，不滚存。</p>\n      </div>\n      <div class=\"faq-item\">\n        <p class=\"q\">可以升级套餐吗？</p>\n        <p class=\"a\">支持随时升级，按剩余天数折算差价。降级需等当前周期结束后生效。</p>\n      </div>\n    </div>\n\n    <div class=\"faq-group\">\n      <h3>设备与使用</h3>\n      <div class=\"faq-item\">\n        <p class=\"q\">超过设备数量限制会怎样？</p>\n        <p class=\"a\">同账号超出允许在线数量的新设备无法连接，旧连接不受影响。如需更多设备，考虑升级到更高套餐。</p>\n      </div>\n      <div class=\"faq-item\">\n        <p class=\"q\">支持哪些系统平台？</p>\n        <p class=\"a\">主流桌面和移动平台均有支持。开通后登录后台查看对应系统的配置说明。</p>\n      </div>\n    </div>\n\n    <div class=\"faq-group\">\n      <h3>节点与线路</h3>\n      <div class=\"faq-item\">\n        <p class=\"q\">基础版和旗舰版节点有什么区别？</p>\n        <p class=\"a\">基础版使用普通线路节点池，旗舰版包含全节点原生流媒体解锁及 IPLC 专线游戏加速优化。团队版额外提供 VIP 专属高带宽节点。</p>\n      </div>\n      <div class=\"faq-item\">\n        <p class=\"q\">流媒体解锁覆盖哪些地区？</p>\n        <p class=\"a\">基础版解锁基础流媒体，旗舰版及以上为全节点原生解锁。具体平台可用性以实际连接为准，不逐一承诺。</p>\n      </div>\n    </div>\n\n    <div class=\"faq-group\">\n      <h3>售后支持</h3>\n      <div class=\"faq-item\">\n        <p class=\"q\">工单响应时间多久？</p>\n        <p class=\"a\">基础版按普通工单处理，旗舰版享 7×24 优先工单，团队版由专属客户经理对接。</p>\n      </div>\n      <div class=\"faq-item\">\n        <p class=\"q\">遇到连接问题怎么排查？</p>\n        <p class=\"a\">先确认账号未过期、流量未耗尽、设备数量未超限。排除以上后提交工单，附上客户端报错截图。</p>\n      </div>\n    </div>\n  </div>\n</section>\n\n</main>\n\n<footer>\n  <div class=\"footer-links\">\n    <a href=\"#top\">回到顶部</a>\n    <a href=\"#plans\">套餐</a>\n    <a href=\"#guide\">使用说明</a>\n    <a href=\"#client\">客户端</a>\n    <a href=\"#faq\">FAQ</a>\n  </div>\n  <p>云深不知处(ysbzc) · 本页面仅作信息展示</p>\n</footer>",
+          "hash": "28e52bdcd8916cacfd15daec53c72afde42bf2c1d5af9bfaba584ee47f33adf4",
+          "seo": {
+            "title": "云深不知处(ysbzc) | 务实可靠的加速服务",
+            "keywords": "云深不知处, ysbzc, 网络加速, 流量套餐, 客户端下载",
+            "description": "云深不知处(ysbzc)提供分层流量套餐与多设备支持，按需选择基础版、旗舰版或团队版，连接稳定、配置简洁。"
+          },
+          "provider": "grok",
+          "model": "glm-5.3",
+          "design": {
+            "no": "6857",
+            "hero": "2 超大字号品牌名铺满首屏的海报式",
+            "palette": "8 酒红配象牙白",
+            "nav": "6 无导航，用区块内的跳转链接",
+            "card": "6 虚线框票据风格",
+            "plans_view": "3 阶梯式递进排列",
+            "faq_view": "3 按主题分组",
+            "tone": "6 清单式务实口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "0jffgoq.cn",
+    "host": "p-96fb846459.0jffgoq.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "652780707d003d5de9f54c5930c46254ec9f0d8571a86be271664fc5c6f29932",
+    "sitemap.xml": "597a44257a4f5046881630cb4b79c3adf416dc0021f612dcbb4eb6584c0ed7fa",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "2d38ed2ca5119e6106b26f2417408cfe2dc350a9e34ddcbfbd1d37433944124b",
+    "robots.txt": "cbc3a37de5b0de1d6e89e40ef6c210999feead36dd2627e6a06b22b6d0db2661",
+    "1becd129ffdd6106e52cb0634c49ce15.txt": "e036d9ff9b58bfe530586023f37670a8b2d54a7ed33db1112a46d42669dbea48"
+  },
+  "revision": "0c33cdb7a5f8fba1c2fcf6d8fedd005e5381ce03d5836682ef725235ca13366e"
+}
